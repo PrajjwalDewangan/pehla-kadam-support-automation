@@ -117,14 +117,6 @@ Run unit tests:
 python -m unittest discover -s tests -v
 ```
 
-## Google Sheet export
-
-To satisfy Deliverable #3 (Google Sheet with `message_id`, `intent`, `draft_reply`):
-
-1. Open Google Sheets and choose **File → Import → Upload**.
-2. Upload `output/pehla_kadam_output.csv`.
-3. Verify 200 data rows, 3 columns (`message_id`, `intent`, `draft_reply`), and exactly 10 non-empty `draft_reply` cells (`M001, M002, M003, M004, M005, M006, M012, M015, M017, M095`).
-
 ## Offline evaluation & honest limits
 
 Running `python run.py --eval-labels data/support_messages_200_labeled.csv` against your 200 manual labels (strictly post-hoc, with zero training on the dataset) achieved:
